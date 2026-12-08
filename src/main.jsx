@@ -1,12 +1,21 @@
 import React from 'react';
 import { createRoot } from 'react-dom/client';
 import './styles.css';
+import educationImage from '../assets/pen_vector_image.png';
+import projectsImage from '../assets/pencil_vector_image.avif';
+import experienceImage from '../assets/orange-marker-supply-free-vector.jpg';
+import honorsImage from '../assets/pendrive_image.png';
+import portraitImage from '../assets/portrait-cutout.png';
+import educationIllustration from '../assets/secondbg.webp';
+import projectIllustration from '../assets/thirdbg.webp';
+import experienceIllustration from '../assets/4thbg.jpg';
+import achievementIllustration from '../assets/images.png';
 
 const navigation = [
-  { label: 'EDUCATION', id: 'education', image: '/assets/pen_vector_image.png' },
-  { label: 'PROJECTS', id: 'projects', image: '/assets/pencil_vector_image.avif' },
-  { label: 'EXPERIENCE', id: 'experience', image: '/assets/orange-marker-supply-free-vector.jpg' },
-  { label: 'HONORS', id: 'achievements', image: '/assets/pendrive_image.png' },
+  { label: 'EDUCATION', id: 'education', image: educationImage },
+  { label: 'PROJECTS', id: 'projects', image: projectsImage },
+  { label: 'EXPERIENCE', id: 'experience', image: experienceImage },
+  { label: 'HONORS', id: 'achievements', image: honorsImage },
 ];
 
 function NavigationTabs() {
@@ -48,7 +57,7 @@ function Hero() {
         <p className="role">A Data Scientist</p>
       </div>
       <div className="portrait-wrap">
-        <img className="portrait" src="/assets/portrait-cutout.png" alt="Aleena Yogindar" />
+        <img className="portrait" src={portraitImage} alt="Aleena Yogindar" />
         <a className="contact" href="mailto:aleenayogi@gmail.com">aleenayogi@gmail.com</a>
       </div>
       <AndroidMascot />
@@ -63,7 +72,7 @@ function SectionHeading({ children, className = '' }) {
 function Education() {
   return (
     <section className="content-section about-section" id="education">
-      <div className="about-illustration"><img src="/assets/secondbg.webp" alt="" /></div>
+      <div className="about-illustration"><img src={educationIllustration} alt="" /></div>
       <div className="paper about-paper">
         <SectionHeading>Education</SectionHeading>
         <h3>Vellore Institute of Technology (VIT), Chennai</h3>
@@ -84,7 +93,7 @@ function Education() {
 function Projects() {
   return (
     <section className="content-section projects-section" id="projects">
-      <div className="project-doodle"><img src="/assets/thirdbg.webp" alt="" /></div>
+      <div className="project-doodle"><img src={projectIllustration} alt="" /></div>
       <div className="project-copy">
         <SectionHeading>Projects</SectionHeading>
         <div className="project-grid">
@@ -121,7 +130,7 @@ function Experience() {
           <article><span className="year">JULY — OCTOBER 2026</span><div><h3>Project Intern — SKU Digital Solutions LLP</h3><p>Remote</p><p>Developed an LLM-powered Android testing platform to automate mobile UI interactions using React, Tauri, Python, Appium, UiAutomator2, and Ollama Cloud, with PostgreSQL for persistent storage. Designed a perception-to-action loop to parse screens, execute actions, detect UI changes, and dynamically re-plan subsequent interactions across mobile interfaces. Supported 30+ automated iterations per run by implementing persistent execution history, screen logging, project management, and reusable workflows for repeated test execution.</p></div></article>
         </div>
       </div>
-      <img className="experience-art" src="/assets/4thbg.jpg" alt="" />
+      <img className="experience-art" src={experienceIllustration} alt="" />
     </section>
   );
 }
@@ -129,7 +138,7 @@ function Experience() {
 function Achievements() {
   return (
     <section className="content-section achievements-section" id="achievements">
-      <img className="achievement-art" src="/assets/images.png" alt="" />
+      <img className="achievement-art" src={achievementIllustration} alt="" />
       <div className="achievement-copy">
         <SectionHeading>Achievements and Honors</SectionHeading>
         <ul className="achievement-list">

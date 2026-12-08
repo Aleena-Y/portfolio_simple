@@ -7,7 +7,7 @@ body { margin: 0; min-width: 320px; overflow-x: hidden; background: #fff; }
 a { color: inherit; }
 .section-grid { position: relative; }
 .hero { min-height: 100vh; height: max(680px, 100vh); overflow: hidden; isolation: isolate; background: #fff; }
-.hero-art { position: absolute; inset: 0; z-index: -1; background: url('/assets/firstbackground.avif') center/cover; opacity: .7; }
+.hero-art { position: absolute; inset: 0; z-index: -1; background: url('../assets/firstbackground.avif') center/cover; opacity: .7; }
 .tabs { position: absolute; top: 6.5%; right: 0; z-index: 5; display: flex; width: clamp(185px, 24vw, 260px); flex-direction: column; gap: 5px; }
 .tab { position: relative; display: flex; height: clamp(51px, 7vw, 74px); align-items: center; justify-content: flex-end; padding-right: 12px; font-family: 'VT323', monospace; font-size: clamp(15px, 1.6vw, 21px); text-decoration: none; transition: transform .2s ease; }
 .tab:hover { transform: translateX(-10px); }
